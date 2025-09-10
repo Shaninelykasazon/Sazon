@@ -9,8 +9,6 @@ public class StudentInfo {
         this.course = course;
     }
     public void displayInfo(){
-        System.out.println("Student Name:" +name);
-        System.out.println("Student Number:" + studentnumber);
         System.out.println( "Course : " + course);
     }
     public static  void main(String[ ] args){
